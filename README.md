@@ -1,44 +1,106 @@
-# SANDEEP'S PORTFOLIO — Personal Developer Portfolio
+# SANDEEP.PORTFOLIO ⚡
+### Battula Venkata Sandeep | CSE Student & Aspiring Software Developer
 
-Cinematic personal developer portfolio for **Battula Venkata Sandeep** (`CSE Student | Aspiring Software Developer`), built with **React**, **Vite**, **TypeScript**, **Tailwind CSS**, **GSAP + ScrollTrigger**, **Framer Motion**, and **Lenis** smooth scrolling.
+> "A Developer in Progress. Always Building. Always Learning. Occasionally Debugging the Same Error for 3 Hours."
 
-## Features
+Welcome to my corner of GitHub.
 
-- Cinematic boot preloader (`SANDEEP'S PORTFOLIO`) with skip option and `prefers-reduced-motion` support
-- Full-screen hero with oversized display typography, interactive character hover states, and circular telemetry aperture framing the real uploaded portrait
-- Lenis smooth scrolling synchronized directly with GSAP ScrollTrigger
-- Sticky editorial About section (**BEYOND THE CODE.**)
-- All **10 verified public GitHub repositories** from `battulasandeep2321-source` with category filtering, subtle 3D tilt cards, live ConversionIQ link, and inspect modal showing verified highlights & repo file structure
-- Verified **Skills** universe with marquee band and zero fictional proficiency bars
-- Scroll-animated vertical **Experience** timeline (**CodeAlpha** & **DecodeLabs**)
-- **Education** journey + verified certifications from the uploaded resume PDF
-- Live embedded **Resume PDF** preview, fullscreen modal, View button, and direct Download button (`/public/assets/Sandeep_Resume.pdf`)
-- Interactive **Contact** section with one-click email copy, `mailto:`, GitHub, and LinkedIn links
-- Floating responsive glass navbar with active section tracking and mobile drawer
+I'm **Battula Venkata Sandeep**, a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning at GLA University, Mathura.
 
-## Local Development
+I build things, break things, fix things, and sometimes pretend the bug was part of the original design.
 
-```bash
-npm install
-npm run dev
-```
+Currently exploring software development, AI/ML, and everything that makes computers do interesting things.
 
-## Production Build
+---
 
-```bash
-npm run build
-npm run preview
-```
+## 🧠 About Me
 
-## Deployment (Vercel / Netlify)
+- 🎓 Pursuing B.Tech in CSE (AI & ML).
+- 💻 Interested in Software Development and Artificial Intelligence.
+- 🐍 Have experience with Python internships and virtual internships.
+- 🚀 Building projects and learning by actually getting my hands dirty.
+- 🔍 Frequently searching for errors that were caused by one missing semicolon.
+- ☕ Coffee is optional. Debugging is not.
 
-- **Vercel**: Connect this repository — `vercel.json` is preconfigured. Build command: `npm run build`, Output directory: `dist`.
-- **Netlify**: Build command: `npm run build`, Publish directory: `dist`. `public/_headers` is preconfigured for PDF preview and security headers.
+**Current status:** Learning, building, debugging, repeating.
 
-## Content Configuration
+---
 
-All personal information, links, projects, skills, experience, and education entries are centralized under `src/data/`:
+## 🛠️ My Tech Universe
 
-- `src/data/portfolio.ts` — identity, links, navigation, internships, education, certifications
-- `src/data/projects.ts` — verified GitHub repository metadata & categories
-- `src/data/skills.ts` — verified technology categories & marquee list
+I work with technologies that help me turn ideas into working applications.
+
+*Some days they cooperate. Some days we negotiate.*
+
+<!-- Keep your verified technology badges or skills section here. -->
+
+---
+
+## 🚀 Projects
+
+I have worked on projects that are available in my public GitHub repositories.
+
+**10 public repositories. Countless lessons. A suspicious number of debugging sessions.**
+
+Check out my repositories and see what I'm building:
+
+👉 [Explore My GitHub Repositories](https://github.com/battulasandeep2321-source?tab=repositories)
+
+---
+
+## 💼 Experience
+
+- **CodeAlpha** — Internship experience.
+- **DecodeLabs** — Internship experience.
+
+Learning how real-world development works, one task and one bug at a time.
+
+---
+
+## 🎓 Education
+
+**B.Tech — Computer Science and Engineering (Artificial Intelligence and Machine Learning)**
+
+GLA University, Mathura.
+
+Currently collecting knowledge instead of Pokémon cards.
+
+---
+
+## 📜 Certifications
+
+Always learning and adding new skills along the way.
+
+---
+
+## 📊 Developer Reality Check
+
+- Code written: A lot.
+- Bugs encountered: Definitely more.
+- Bugs fixed: Eventually.
+- Stack Overflow visits: Let's not discuss that.
+- Learning: Still ongoing.
+- Giving up: Not in the roadmap.
+
+---
+
+## 🌐 Find Me Around the Internet
+
+- 💻 GitHub: [battulasandeep2321-source](https://github.com/battulasandeep2321-source)
+- 🔗 LinkedIn: [Connect with me](https://www.linkedin.com/in/sandeep-battula-599418380/)
+- 📧 Email: [battula.sandeep_cs.aiml25@gla.ac.in](mailto:battula.sandeep_cs.aiml25@gla.ac.in)
+
+---
+
+## ⚡ Final Words
+
+I'm not claiming to know everything.
+
+I'm just a developer in progress who enjoys learning, building, experimenting, and occasionally questioning why the code worked yesterday but refuses to work today.
+
+**Still learning. Still building. Still debugging.**
+
+
+### Thanks for visiting SANDEEP.PORTFOLIO.
+
+*If something works, don't touch it. If it breaks, well... that's tomorrow's problem.* 😌
